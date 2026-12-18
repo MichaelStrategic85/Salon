@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-18T14:08:57.459Z",
+  "currency": "AED",
+  "notice": "No approved data has been published yet. Values remain zero until local records are reviewed, approved, and published.",
+  "summary": {
+    "revenueCents": 0,
+    "expenseCents": 0,
+    "operatingResultCents": 0,
+    "transactionCount": 0,
+    "averageTransactionCents": 0,
+    "expenseToRevenueRatio": null,
+    "operatingMargin": null
+  },
+  "daily": [],
+  "expenseCategories": [],
+  "treatments": [],
+  "period": {
+    "from": null,
+    "to": null
+  }
+}

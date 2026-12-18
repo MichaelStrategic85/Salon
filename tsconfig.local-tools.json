@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".local-tools",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,
+    "incremental": false
+  },
+  "include": ["scripts/**/*.ts", "lib/local/**/*.ts", "lib/public-data.ts"]
+}

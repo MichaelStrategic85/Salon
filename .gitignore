@@ -1,0 +1,22 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+.local-tools/
+*.tsbuildinfo
+dev.log
+
+# local-only financial source data and SQLite records
+local-data/
+*.db
+*.db-journal
+
+# environment secrets
+.env
+.env.local
+.env*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
