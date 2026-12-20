@@ -2,6 +2,8 @@
 
 A Next.js financial and operational intelligence platform for KRG Ladies Salon in JVC, Dubai. It turns private handwritten ledgers and expenses into reviewed structured records, then publishes only aggregated approved analytics.
 
+> **Home page (from 20 Dec 2026):** `/` now serves `public/dashboard.html`, the same KRG Daily Performance dashboard as the Claude artifact, with the reconciled revenue lines (including stylist names) embedded. This was the owner's choice; the aggregate screens below remain at their own routes.
+
 ## Privacy-first workflow
 
 ```text

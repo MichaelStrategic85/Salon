@@ -1,467 +1,767 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T11:02:50.000Z",
+  "generatedAt": "2026-12-20T11:12:50.000Z",
   "currency": "AED",
-  "notice": "Revenue from the KRG Ladies Salon revenue book, 2026-09-24 to 2026-12-19, reconciled day by day against the paper totals. Expenses are not yet included, so the operating result currently equals revenue. Management reporting, not audited accounting.",
+  "notice": "Revenue from the KRG Ladies Salon revenue book, 2026-09-24 to 2026-12-19, reconciled day by day against the paper totals. Revenue is shown before VAT; VAT collected is shown separately. Expenses are not yet included, so the operating result currently equals revenue. Management reporting, not audited accounting.",
   "summary": {
-    "revenueCents": 14713225,
+    "revenueCents": 14244800,
     "expenseCents": 0,
-    "operatingResultCents": 14713225,
+    "operatingResultCents": 14244800,
     "transactionCount": 1243,
-    "averageTransactionCents": 11837,
+    "averageTransactionCents": 11460,
     "expenseToRevenueRatio": 0,
     "operatingMargin": 100
   },
   "daily": [
     {
       "date": "2026-09-24",
-      "revenueCents": 164650,
+      "revenueCents": 163800,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 114000,
+      "cardCents": 47000,
+      "otherCents": 2800,
+      "vatCents": 850
     },
     {
       "date": "2026-09-25",
-      "revenueCents": 254170,
+      "revenueCents": 245500,
       "expenseCents": 0,
-      "transactionCount": 22
+      "transactionCount": 22,
+      "cashCents": 56000,
+      "cardCents": 173400,
+      "otherCents": 16100,
+      "vatCents": 8670
     },
     {
       "date": "2026-09-26",
-      "revenueCents": 274935,
+      "revenueCents": 264700,
       "expenseCents": 0,
-      "transactionCount": 22
+      "transactionCount": 22,
+      "cashCents": 60000,
+      "cardCents": 204700,
+      "otherCents": 0,
+      "vatCents": 10235
     },
     {
       "date": "2026-09-27",
-      "revenueCents": 233040,
+      "revenueCents": 228700,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 106000,
+      "cardCents": 86800,
+      "otherCents": 35900,
+      "vatCents": 4340
     },
     {
       "date": "2026-09-29",
-      "revenueCents": 61235,
+      "revenueCents": 59700,
       "expenseCents": 0,
-      "transactionCount": 6
+      "transactionCount": 6,
+      "cashCents": 9000,
+      "cardCents": 50700,
+      "otherCents": 0,
+      "vatCents": 1535
     },
     {
       "date": "2026-09-30",
-      "revenueCents": 228450,
+      "revenueCents": 219500,
       "expenseCents": 0,
-      "transactionCount": 21
+      "transactionCount": 21,
+      "cashCents": 13800,
+      "cardCents": 179000,
+      "otherCents": 26700,
+      "vatCents": 8950
     },
     {
       "date": "2026-10-01",
-      "revenueCents": 271190,
+      "revenueCents": 261800,
       "expenseCents": 0,
-      "transactionCount": 21
+      "transactionCount": 21,
+      "cashCents": 74000,
+      "cardCents": 187800,
+      "otherCents": 0,
+      "vatCents": 9390
     },
     {
       "date": "2026-10-02",
-      "revenueCents": 232450,
+      "revenueCents": 223500,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 44500,
+      "cardCents": 179000,
+      "otherCents": 0,
+      "vatCents": 8950
     },
     {
       "date": "2026-10-03",
-      "revenueCents": 201630,
+      "revenueCents": 194600,
       "expenseCents": 0,
-      "transactionCount": 19
+      "transactionCount": 19,
+      "cashCents": 54000,
+      "cardCents": 140600,
+      "otherCents": 0,
+      "vatCents": 7030
     },
     {
       "date": "2026-10-04",
-      "revenueCents": 183650,
+      "revenueCents": 177000,
       "expenseCents": 0,
-      "transactionCount": 19
+      "transactionCount": 19,
+      "cashCents": 39000,
+      "cardCents": 138000,
+      "otherCents": 0,
+      "vatCents": 6650
     },
     {
       "date": "2026-10-06",
-      "revenueCents": 261870,
+      "revenueCents": 250000,
       "expenseCents": 0,
-      "transactionCount": 24
+      "transactionCount": 24,
+      "cashCents": 0,
+      "cardCents": 237400,
+      "otherCents": 12600,
+      "vatCents": 11870
     },
     {
       "date": "2026-10-07",
-      "revenueCents": 239335,
+      "revenueCents": 231700,
       "expenseCents": 0,
-      "transactionCount": 18
+      "transactionCount": 18,
+      "cashCents": 76000,
+      "cardCents": 153700,
+      "otherCents": 2000,
+      "vatCents": 7635
     },
     {
       "date": "2026-10-08",
-      "revenueCents": 95135,
+      "revenueCents": 90800,
       "expenseCents": 0,
-      "transactionCount": 8
+      "transactionCount": 8,
+      "cashCents": 4100,
+      "cardCents": 86700,
+      "otherCents": 0,
+      "vatCents": 4335
     },
     {
       "date": "2026-10-09",
-      "revenueCents": 147395,
+      "revenueCents": 144400,
       "expenseCents": 0,
-      "transactionCount": 15
+      "transactionCount": 15,
+      "cashCents": 84500,
+      "cardCents": 59900,
+      "otherCents": 0,
+      "vatCents": 2995
     },
     {
       "date": "2026-10-10",
-      "revenueCents": 248230,
+      "revenueCents": 241600,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 109000,
+      "cardCents": 132600,
+      "otherCents": 0,
+      "vatCents": 6630
     },
     {
       "date": "2026-10-11",
-      "revenueCents": 213405,
+      "revenueCents": 206100,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 60000,
+      "cardCents": 146100,
+      "otherCents": 0,
+      "vatCents": 7305
     },
     {
       "date": "2026-10-13",
-      "revenueCents": 217890,
+      "revenueCents": 209800,
       "expenseCents": 0,
-      "transactionCount": 21
+      "transactionCount": 21,
+      "cashCents": 48000,
+      "cardCents": 161800,
+      "otherCents": 0,
+      "vatCents": 8090
     },
     {
       "date": "2026-10-14",
-      "revenueCents": 196235,
+      "revenueCents": 192700,
       "expenseCents": 0,
-      "transactionCount": 16
+      "transactionCount": 16,
+      "cashCents": 122000,
+      "cardCents": 70700,
+      "otherCents": 0,
+      "vatCents": 3535
     },
     {
       "date": "2026-10-15",
-      "revenueCents": 203310,
+      "revenueCents": 197200,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 35000,
+      "cardCents": 162200,
+      "otherCents": 0,
+      "vatCents": 6110
     },
     {
       "date": "2026-10-16",
-      "revenueCents": 149580,
+      "revenueCents": 143600,
       "expenseCents": 0,
-      "transactionCount": 13
+      "transactionCount": 13,
+      "cashCents": 24000,
+      "cardCents": 119600,
+      "otherCents": 0,
+      "vatCents": 5980
     },
     {
       "date": "2026-10-17",
-      "revenueCents": 201500,
+      "revenueCents": 195000,
       "expenseCents": 0,
-      "transactionCount": 16
+      "transactionCount": 16,
+      "cashCents": 65000,
+      "cardCents": 130000,
+      "otherCents": 0,
+      "vatCents": 6500
     },
     {
       "date": "2026-10-18",
-      "revenueCents": 258615,
+      "revenueCents": 251000,
       "expenseCents": 0,
-      "transactionCount": 24
+      "transactionCount": 24,
+      "cashCents": 98700,
+      "cardCents": 152300,
+      "otherCents": 0,
+      "vatCents": 7615
     },
     {
       "date": "2026-10-20",
-      "revenueCents": 135485,
+      "revenueCents": 130500,
       "expenseCents": 0,
-      "transactionCount": 13
+      "transactionCount": 13,
+      "cashCents": 28000,
+      "cardCents": 99700,
+      "otherCents": 2800,
+      "vatCents": 4985
     },
     {
       "date": "2026-10-21",
-      "revenueCents": 121525,
+      "revenueCents": 117200,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 30700,
+      "cardCents": 86500,
+      "otherCents": 0,
+      "vatCents": 4325
     },
     {
       "date": "2026-10-22",
-      "revenueCents": 148750,
+      "revenueCents": 145700,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 81900,
+      "cardCents": 61000,
+      "otherCents": 2800,
+      "vatCents": 3050
     },
     {
       "date": "2026-10-23",
-      "revenueCents": 246440,
+      "revenueCents": 239600,
       "expenseCents": 0,
-      "transactionCount": 23
+      "transactionCount": 23,
+      "cashCents": 102800,
+      "cardCents": 136800,
+      "otherCents": 0,
+      "vatCents": 6840
     },
     {
       "date": "2026-10-24",
-      "revenueCents": 228920,
+      "revenueCents": 222900,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 102500,
+      "cardCents": 120400,
+      "otherCents": 0,
+      "vatCents": 6020
     },
     {
       "date": "2026-10-25",
-      "revenueCents": 145690,
+      "revenueCents": 144700,
       "expenseCents": 0,
-      "transactionCount": 9
+      "transactionCount": 9,
+      "cashCents": 112000,
+      "cardCents": 19800,
+      "otherCents": 12900,
+      "vatCents": 990
     },
     {
       "date": "2026-10-27",
-      "revenueCents": 121900,
+      "revenueCents": 117000,
       "expenseCents": 0,
-      "transactionCount": 12
+      "transactionCount": 12,
+      "cashCents": 19000,
+      "cardCents": 98000,
+      "otherCents": 0,
+      "vatCents": 4900
     },
     {
       "date": "2026-10-28",
-      "revenueCents": 221150,
+      "revenueCents": 215700,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 106700,
+      "cardCents": 109000,
+      "otherCents": 0,
+      "vatCents": 5450
     },
     {
       "date": "2026-10-29",
-      "revenueCents": 249060,
+      "revenueCents": 241400,
       "expenseCents": 0,
-      "transactionCount": 22
+      "transactionCount": 22,
+      "cashCents": 45500,
+      "cardCents": 153200,
+      "otherCents": 42700,
+      "vatCents": 7660
     },
     {
       "date": "2026-10-30",
-      "revenueCents": 269735,
+      "revenueCents": 265700,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 128500,
+      "cardCents": 80700,
+      "otherCents": 56500,
+      "vatCents": 4035
     },
     {
       "date": "2026-10-31",
-      "revenueCents": 283700,
+      "revenueCents": 274000,
       "expenseCents": 0,
-      "transactionCount": 25
+      "transactionCount": 25,
+      "cashCents": 80000,
+      "cardCents": 194000,
+      "otherCents": 0,
+      "vatCents": 9700
     },
     {
       "date": "2026-11-01",
-      "revenueCents": 173825,
+      "revenueCents": 170400,
       "expenseCents": 0,
-      "transactionCount": 15
+      "transactionCount": 15,
+      "cashCents": 30500,
+      "cardCents": 68500,
+      "otherCents": 71400,
+      "vatCents": 3425
     },
     {
       "date": "2026-11-03",
-      "revenueCents": 138010,
+      "revenueCents": 133200,
       "expenseCents": 0,
-      "transactionCount": 10
+      "transactionCount": 10,
+      "cashCents": 37000,
+      "cardCents": 96200,
+      "otherCents": 0,
+      "vatCents": 4810
     },
     {
       "date": "2026-11-04",
-      "revenueCents": 221550,
+      "revenueCents": 217400,
       "expenseCents": 0,
-      "transactionCount": 19
+      "transactionCount": 19,
+      "cashCents": 66000,
+      "cardCents": 83000,
+      "otherCents": 68400,
+      "vatCents": 4150
     },
     {
       "date": "2026-11-05",
-      "revenueCents": 136735,
+      "revenueCents": 131700,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 31000,
+      "cardCents": 100700,
+      "otherCents": 0,
+      "vatCents": 5035
     },
     {
       "date": "2026-11-06",
-      "revenueCents": 286405,
+      "revenueCents": 274100,
       "expenseCents": 0,
-      "transactionCount": 25
+      "transactionCount": 25,
+      "cashCents": 14000,
+      "cardCents": 246100,
+      "otherCents": 14000,
+      "vatCents": 12305
     },
     {
       "date": "2026-11-07",
-      "revenueCents": 282670,
+      "revenueCents": 275900,
       "expenseCents": 0,
-      "transactionCount": 25
+      "transactionCount": 25,
+      "cashCents": 116000,
+      "cardCents": 135400,
+      "otherCents": 24500,
+      "vatCents": 6770
     },
     {
       "date": "2026-11-08",
-      "revenueCents": 115200,
+      "revenueCents": 112100,
       "expenseCents": 0,
-      "transactionCount": 8
+      "transactionCount": 8,
+      "cashCents": 50500,
+      "cardCents": 61600,
+      "otherCents": 0,
+      "vatCents": 3100
     },
     {
       "date": "2026-11-10",
-      "revenueCents": 244290,
+      "revenueCents": 234300,
       "expenseCents": 0,
-      "transactionCount": 20
+      "transactionCount": 20,
+      "cashCents": 34500,
+      "cardCents": 199800,
+      "otherCents": 0,
+      "vatCents": 9990
     },
     {
       "date": "2026-11-11",
-      "revenueCents": 113295,
+      "revenueCents": 107900,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 0,
+      "cardCents": 107900,
+      "otherCents": 0,
+      "vatCents": 5395
     },
     {
       "date": "2026-11-12",
-      "revenueCents": 293470,
+      "revenueCents": 284500,
       "expenseCents": 0,
-      "transactionCount": 22
+      "transactionCount": 22,
+      "cashCents": 91500,
+      "cardCents": 180300,
+      "otherCents": 12700,
+      "vatCents": 8970
     },
     {
       "date": "2026-11-13",
-      "revenueCents": 287135,
+      "revenueCents": 281200,
       "expenseCents": 0,
-      "transactionCount": 26
+      "transactionCount": 26,
+      "cashCents": 162500,
+      "cardCents": 118700,
+      "otherCents": 0,
+      "vatCents": 5935
     },
     {
       "date": "2026-11-14",
-      "revenueCents": 267580,
+      "revenueCents": 257800,
       "expenseCents": 0,
-      "transactionCount": 21
+      "transactionCount": 21,
+      "cashCents": 0,
+      "cardCents": 195600,
+      "otherCents": 62200,
+      "vatCents": 9780
     },
     {
       "date": "2026-11-15",
-      "revenueCents": 107045,
+      "revenueCents": 104400,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 51500,
+      "cardCents": 52900,
+      "otherCents": 0,
+      "vatCents": 2645
     },
     {
       "date": "2026-11-17",
-      "revenueCents": 170405,
+      "revenueCents": 163100,
       "expenseCents": 0,
-      "transactionCount": 15
+      "transactionCount": 15,
+      "cashCents": 17000,
+      "cardCents": 146100,
+      "otherCents": 0,
+      "vatCents": 7305
     },
     {
       "date": "2026-11-18",
-      "revenueCents": 242800,
+      "revenueCents": 237500,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 131500,
+      "cardCents": 106000,
+      "otherCents": 0,
+      "vatCents": 5300
     },
     {
       "date": "2026-11-19",
-      "revenueCents": 131300,
+      "revenueCents": 127600,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 48000,
+      "cardCents": 74000,
+      "otherCents": 5600,
+      "vatCents": 3700
     },
     {
       "date": "2026-11-20",
-      "revenueCents": 151935,
+      "revenueCents": 144700,
       "expenseCents": 0,
-      "transactionCount": 12
+      "transactionCount": 12,
+      "cashCents": 0,
+      "cardCents": 144700,
+      "otherCents": 0,
+      "vatCents": 7235
     },
     {
       "date": "2026-11-21",
-      "revenueCents": 162340,
+      "revenueCents": 159300,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 88000,
+      "cardCents": 60800,
+      "otherCents": 10500,
+      "vatCents": 3040
     },
     {
       "date": "2026-11-22",
-      "revenueCents": 174685,
+      "revenueCents": 170700,
       "expenseCents": 0,
-      "transactionCount": 16
+      "transactionCount": 16,
+      "cashCents": 79000,
+      "cardCents": 79700,
+      "otherCents": 12000,
+      "vatCents": 3985
     },
     {
       "date": "2026-11-24",
-      "revenueCents": 171520,
+      "revenueCents": 164400,
       "expenseCents": 0,
-      "transactionCount": 15
+      "transactionCount": 15,
+      "cashCents": 22000,
+      "cardCents": 142400,
+      "otherCents": 0,
+      "vatCents": 7120
     },
     {
       "date": "2026-11-25",
-      "revenueCents": 224810,
+      "revenueCents": 215200,
       "expenseCents": 0,
-      "transactionCount": 19
+      "transactionCount": 19,
+      "cashCents": 9000,
+      "cardCents": 192200,
+      "otherCents": 14000,
+      "vatCents": 9610
     },
     {
       "date": "2026-11-26",
-      "revenueCents": 204725,
+      "revenueCents": 200000,
       "expenseCents": 0,
-      "transactionCount": 16
+      "transactionCount": 16,
+      "cashCents": 105500,
+      "cardCents": 94500,
+      "otherCents": 0,
+      "vatCents": 4725
     },
     {
       "date": "2026-11-27",
-      "revenueCents": 216450,
+      "revenueCents": 212300,
       "expenseCents": 0,
-      "transactionCount": 19
+      "transactionCount": 19,
+      "cashCents": 88000,
+      "cardCents": 83000,
+      "otherCents": 41300,
+      "vatCents": 4150
     },
     {
       "date": "2026-11-28",
-      "revenueCents": 147285,
+      "revenueCents": 140700,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 9000,
+      "cardCents": 131700,
+      "otherCents": 0,
+      "vatCents": 6585
     },
     {
       "date": "2026-11-29",
-      "revenueCents": 157185,
+      "revenueCents": 150600,
       "expenseCents": 0,
-      "transactionCount": 13
+      "transactionCount": 13,
+      "cashCents": 0,
+      "cardCents": 131700,
+      "otherCents": 18900,
+      "vatCents": 6585
     },
     {
       "date": "2026-12-01",
-      "revenueCents": 238770,
+      "revenueCents": 227400,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 0,
+      "cardCents": 227400,
+      "otherCents": 0,
+      "vatCents": 11370
     },
     {
       "date": "2026-12-02",
-      "revenueCents": 293955,
+      "revenueCents": 281100,
       "expenseCents": 0,
-      "transactionCount": 25
+      "transactionCount": 25,
+      "cashCents": 24000,
+      "cardCents": 257100,
+      "otherCents": 0,
+      "vatCents": 12855
     },
     {
       "date": "2026-12-03",
-      "revenueCents": 196500,
+      "revenueCents": 191000,
       "expenseCents": 0,
-      "transactionCount": 16
+      "transactionCount": 16,
+      "cashCents": 67000,
+      "cardCents": 110000,
+      "otherCents": 14000,
+      "vatCents": 5500
     },
     {
       "date": "2026-12-04",
-      "revenueCents": 289405,
+      "revenueCents": 276600,
       "expenseCents": 0,
-      "transactionCount": 24
+      "transactionCount": 24,
+      "cashCents": 21500,
+      "cardCents": 255100,
+      "otherCents": 0,
+      "vatCents": 12805
     },
     {
       "date": "2026-12-05",
-      "revenueCents": 147750,
+      "revenueCents": 144000,
       "expenseCents": 0,
-      "transactionCount": 10
+      "transactionCount": 10,
+      "cashCents": 69000,
+      "cardCents": 75000,
+      "otherCents": 0,
+      "vatCents": 3750
     },
     {
       "date": "2026-12-06",
-      "revenueCents": 134630,
+      "revenueCents": 129200,
       "expenseCents": 0,
-      "transactionCount": 10
+      "transactionCount": 10,
+      "cashCents": 0,
+      "cardCents": 108600,
+      "otherCents": 20600,
+      "vatCents": 5430
     },
     {
       "date": "2026-12-08",
-      "revenueCents": 29525,
+      "revenueCents": 28500,
       "expenseCents": 0,
-      "transactionCount": 3
+      "transactionCount": 3,
+      "cashCents": 8000,
+      "cardCents": 20500,
+      "otherCents": 0,
+      "vatCents": 1025
     },
     {
       "date": "2026-12-09",
-      "revenueCents": 142570,
+      "revenueCents": 137400,
       "expenseCents": 0,
-      "transactionCount": 11
+      "transactionCount": 11,
+      "cashCents": 34000,
+      "cardCents": 103400,
+      "otherCents": 0,
+      "vatCents": 5170
     },
     {
       "date": "2026-12-10",
-      "revenueCents": 159385,
+      "revenueCents": 154700,
       "expenseCents": 0,
-      "transactionCount": 15
+      "transactionCount": 15,
+      "cashCents": 61000,
+      "cardCents": 93700,
+      "otherCents": 0,
+      "vatCents": 4685
     },
     {
       "date": "2026-12-11",
-      "revenueCents": 207350,
+      "revenueCents": 199000,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 32000,
+      "cardCents": 167000,
+      "otherCents": 0,
+      "vatCents": 8350
     },
     {
       "date": "2026-12-12",
-      "revenueCents": 169840,
+      "revenueCents": 164300,
       "expenseCents": 0,
-      "transactionCount": 14
+      "transactionCount": 14,
+      "cashCents": 43000,
+      "cardCents": 110800,
+      "otherCents": 10500,
+      "vatCents": 5540
     },
     {
       "date": "2026-12-13",
-      "revenueCents": 199155,
+      "revenueCents": 191100,
       "expenseCents": 0,
-      "transactionCount": 17
+      "transactionCount": 17,
+      "cashCents": 30000,
+      "cardCents": 161100,
+      "otherCents": 0,
+      "vatCents": 8055
     },
     {
       "date": "2026-12-15",
-      "revenueCents": 158750,
+      "revenueCents": 153000,
       "expenseCents": 0,
-      "transactionCount": 12
+      "transactionCount": 12,
+      "cashCents": 38000,
+      "cardCents": 115000,
+      "otherCents": 0,
+      "vatCents": 5750
     },
     {
       "date": "2026-12-16",
-      "revenueCents": 134400,
+      "revenueCents": 128500,
       "expenseCents": 0,
-      "transactionCount": 12
+      "transactionCount": 12,
+      "cashCents": 0,
+      "cardCents": 118000,
+      "otherCents": 10500,
+      "vatCents": 5900
     },
     {
       "date": "2026-12-17",
-      "revenueCents": 275360,
+      "revenueCents": 270500,
       "expenseCents": 0,
-      "transactionCount": 23
+      "transactionCount": 23,
+      "cashCents": 170500,
+      "cardCents": 97200,
+      "otherCents": 2800,
+      "vatCents": 4860
     },
     {
       "date": "2026-12-18",
-      "revenueCents": 273355,
+      "revenueCents": 264600,
       "expenseCents": 0,
-      "transactionCount": 24
+      "transactionCount": 24,
+      "cashCents": 89500,
+      "cardCents": 175100,
+      "otherCents": 0,
+      "vatCents": 8755
     },
     {
       "date": "2026-12-19",
-      "revenueCents": 129620,
+      "revenueCents": 125800,
       "expenseCents": 0,
-      "transactionCount": 12
+      "transactionCount": 12,
+      "cashCents": 44500,
+      "cardCents": 76400,
+      "otherCents": 4900,
+      "vatCents": 3820
     }
   ],
   "expenseCategories": [],
@@ -469,78 +769,78 @@
     {
       "treatment": "Nails",
       "count": 445,
-      "revenueCents": 5607130,
-      "averagePriceCents": 12600,
+      "revenueCents": 5423100,
+      "averagePriceCents": 12187,
       "averageDurationMinutes": 139
     },
     {
       "treatment": "Lashes",
       "count": 260,
-      "revenueCents": 3145360,
-      "averagePriceCents": 12098,
+      "revenueCents": 3044100,
+      "averagePriceCents": 11708,
       "averageDurationMinutes": 84
     },
     {
       "treatment": "Gel polish (feet)",
       "count": 177,
-      "revenueCents": 2056690,
-      "averagePriceCents": 11620,
+      "revenueCents": 1988900,
+      "averagePriceCents": 11237,
       "averageDurationMinutes": 71
     },
     {
       "treatment": "Pedicure",
       "count": 107,
-      "revenueCents": 1505425,
-      "averagePriceCents": 14069,
+      "revenueCents": 1462200,
+      "averagePriceCents": 13665,
       "averageDurationMinutes": 96
     },
     {
       "treatment": "Hair",
       "count": 73,
-      "revenueCents": 1289775,
-      "averagePriceCents": 17668,
+      "revenueCents": 1249600,
+      "averagePriceCents": 17118,
       "averageDurationMinutes": 123
     },
     {
       "treatment": "Eyebrows & threading",
       "count": 95,
-      "revenueCents": 403420,
-      "averagePriceCents": 4247,
+      "revenueCents": 392200,
+      "averagePriceCents": 4128,
       "averageDurationMinutes": 23
     },
     {
       "treatment": "Other services",
       "count": 22,
-      "revenueCents": 242780,
-      "averagePriceCents": 11035,
+      "revenueCents": 237100,
+      "averagePriceCents": 10777,
       "averageDurationMinutes": 84
     },
     {
       "treatment": "Waxing",
       "count": 24,
-      "revenueCents": 186370,
-      "averagePriceCents": 7765,
+      "revenueCents": 181100,
+      "averagePriceCents": 7546,
       "averageDurationMinutes": 34
     },
     {
       "treatment": "Manicure",
       "count": 16,
-      "revenueCents": 151475,
-      "averagePriceCents": 9467,
+      "revenueCents": 146500,
+      "averagePriceCents": 9156,
       "averageDurationMinutes": 65
     },
     {
       "treatment": "Foot care & removals",
       "count": 22,
-      "revenueCents": 89800,
-      "averagePriceCents": 4082,
+      "revenueCents": 86000,
+      "averagePriceCents": 3909,
       "averageDurationMinutes": 22
     },
     {
       "treatment": "Facials",
       "count": 2,
-      "revenueCents": 35000,
-      "averagePriceCents": 17500,
+      "revenueCents": 34000,
+      "averagePriceCents": 17000,
       "averageDurationMinutes": null
     }
   ],
