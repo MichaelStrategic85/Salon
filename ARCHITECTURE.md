@@ -17,4 +17,6 @@ Vercel public dashboard
 - `lib/local/` contains the configurable folder scanner, OCR adapter, parsers, SQLite access, audit trail, and publisher.
 - `data/public-dashboard.json` is the only dataset intended to be committed and deployed. It contains totals and grouped daily/category/treatment statistics only.
 
-The OCR parser never auto-approves financial records. It stores low-confidence extractions for review; missing times remain allowed and duration reporting excludes them.
+`scripts/daily-update.ts` runs all of these steps once a day. The AI reader (`lib/local/reader.ts`) only transcribes; `lib/local/ledger.ts` approves a page when it matches its own written totals and holds everything else for review.
+
+The older OCR parser never auto-approves financial records. It stores low-confidence extractions for review; missing times remain allowed and duration reporting excludes them.

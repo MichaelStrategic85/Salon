@@ -5,6 +5,11 @@ export type DailyMetric = {
   revenueCents: number;
   expenseCents: number;
   transactionCount: number;
+  /** How the day was paid. Cash + card + other = revenue; VAT was collected on top. */
+  cashCents: number;
+  cardCents: number;
+  otherCents: number;
+  vatCents: number;
 };
 
 export type PublicDashboardData = {
@@ -30,9 +35,11 @@ export type PublicDashboardData = {
     averagePriceCents: number;
     averageDurationMinutes: number | null;
   }[];
+  /** Recorded on paper but left out of every figure until someone checks them. */
+  awaitingReview: { dates: string[]; undatedPages: number; expenseEntries: number };
   period: { from: string | null; to: string | null };
 };
 
 export function getPublicDashboard(): PublicDashboardData {
-  return dashboard as PublicDashboardData;
+  return dashboard as unknown as PublicDashboardData;
 }

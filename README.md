@@ -46,9 +46,29 @@ npm.cmd run process-folder
 npm.cmd run publish-dashboard
 ```
 
+## Automatic daily update
+
+A Windows scheduled task, **KRG Salon daily update**, runs every day at 23:00, or as soon as the computer is next available while you are signed in. It:
+
+1. Starts OneDrive if needed and looks for new photos in the master folder.
+2. Reads each new page with Claude through the Claude Code login on this computer. A copy of the photo is sent to Anthropic for reading; the reader has no access to other files.
+3. Approves a sales page only when its date is consistent and cash, card and ClassPass each match the totals written on it. Expense lists must match their own written total. Everything else waits in **Document review**, and the dashboard says what is missing.
+4. Rebuilds `data/public-dashboard.json` and, if `SITE_AUTO_PUBLISH=true`, commits and pushes that one file so Vercel updates the live site.
+
+Revenue excludes VAT, which is shown separately.
+
+```powershell
+claude                      # once: sign in with /login
+npm.cmd run daily-update    # run it now
+npm.cmd test                # check the approval rules
+powershell -ExecutionPolicy Bypass -File scripts\install-daily-task.ps1 -At 22:00   # install, or change the time
+```
+
+Settings are in `.env.local` (see `.env.example`). Results are logged in `local-data/daily-update.log`. Failed pages are tried again on the next run.
+
 ## OCR and file handling
 
-The scanner recursively supports `.png`, `.jpg`, `.jpeg`, and `.pdf` files and uses a SHA-256 fingerprint to avoid processing a file twice. It never changes or uploads the originals. Filenames are classified with configurable revenue/expense hints; unrecognised files are retained as `unknown` for manual review.
+The scanner recursively supports `.png`, `.jpg`, `.jpeg`, and `.pdf` files and uses a SHA-256 fingerprint to avoid processing a file twice. It never changes the originals. Folder and file names are classified with configurable revenue/expense hints; unrecognised files are retained as `unknown` for manual review.
 
 OCR is disabled by default so a normal installation never downloads language data unexpectedly. To enable local English OCR, set `OCR_ENABLED=true` in `.env.local` before scanning. Tesseract extraction is deliberately conservative: it does not auto-approve values, does not infer missing financial amounts, and gives every extracted record a review status. PDF OCR requires a locally configured PDF OCR provider in a later integration; PDFs are still indexed and available for review now.
 

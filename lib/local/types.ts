@@ -14,7 +14,7 @@ export type SalonSettings = {
 
 export const DEFAULT_SETTINGS: SalonSettings = {
   revenueFilePatterns: ["revenue", "sales", "ledger", "daily", "income"],
-  expenseFilePatterns: ["expense", "receipt", "invoice", "rent", "salary", "utility", "supplies"],
+  expenseFilePatterns: ["expense", "expenditure", "receipt", "invoice", "rent", "salary", "utility", "supplies"],
   expenseCategories: [
     "Rent",
     "Salaries",
@@ -41,7 +41,12 @@ export type ExtractedRevenue = {
   employeeName: string | null;
   treatmentName: string | null;
   treatmentCategory: string | null;
+  /** Cash + card + ClassPass/transfer. VAT is held separately because it is not salon income. */
   amountCents: number | null;
+  cashCents?: number;
+  cardCents?: number;
+  vatCents?: number;
+  otherCents?: number;
   paymentMethod: string | null;
   startTime: string | null;
   endTime: string | null;

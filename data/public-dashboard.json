@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T14:08:57.459Z",
+  "generatedAt": "2026-12-19T17:12:21.522Z",
   "currency": "AED",
   "notice": "No approved data has been published yet. Values remain zero until local records are reviewed, approved, and published.",
   "summary": {
@@ -15,6 +15,11 @@
   "daily": [],
   "expenseCategories": [],
   "treatments": [],
+  "awaitingReview": {
+    "dates": [],
+    "undatedPages": 0,
+    "expenseEntries": 0
+  },
   "period": {
     "from": null,
     "to": null

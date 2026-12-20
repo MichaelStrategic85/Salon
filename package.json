@@ -9,6 +9,8 @@
     "typecheck": "tsc --noEmit",
     "build-local-tools": "tsc -p tsconfig.local-tools.json",
     "process-folder": "npm run build-local-tools && node .local-tools/scripts/process-folder.js",
+    "daily-update": "npm run build-local-tools && node .local-tools/scripts/daily-update.js",
+    "test": "npm run build-local-tools && node --test .local-tools/scripts/ledger.test.js",
     "publish-dashboard": "npm run build-local-tools && node .local-tools/scripts/publish-dashboard.js"
   },
   "dependencies": {
@@ -22,6 +24,7 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "recharts": "^2.15.0",
+    "sharp": "^0.35.6",
     "sql.js": "^1.13.0",
     "tesseract.js": "^6.0.1",
     "zod": "^3.24.1"

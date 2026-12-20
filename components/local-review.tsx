@@ -17,7 +17,7 @@ export function LocalReview() {
   const refresh = useCallback(async () => { setLoading(true); try { setQueue(await api("/api/local/review")); setError(""); } catch (e) { setError(e instanceof Error ? e.message : "Could not read review queue."); } finally { setLoading(false); } }, []);
   useEffect(() => { void refresh(); }, [refresh]);
   return <div className="space-y-6">
-    <div className="rounded-xl border border-[#f0d69e] bg-[#fff7e6] p-4 text-sm text-[#765721]">OCR is an extraction aid only. Verify the original document, correct uncertain fields, then explicitly approve. Approved records are never silently overwritten.</div>
+    <div className="rounded-xl border border-[#f0d69e] bg-[#fff7e6] p-4 text-sm text-[#765721]">Pages whose rows match their own written totals are approved automatically. Anything marked "Check" needs you to compare it with the original, correct it and approve it. Approved records are never silently overwritten.</div>
     {error && <p className="rounded-xl bg-[#fde5e1] p-3 text-sm text-[#a33e35]">{error}</p>}
     <ManualEntry documents={queue.documents} onCreated={refresh} />
     <ReviewTable title="Revenue transaction review" type="revenue" rows={queue.revenue} loading={loading} onChanged={refresh} />

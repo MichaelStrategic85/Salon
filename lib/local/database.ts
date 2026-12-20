@@ -1,5 +1,5 @@
 import { existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import initSqlJs, { type Database } from "sql.js";
 import { databasePath, localDataDirectory } from "./config";
@@ -13,16 +13,45 @@ async function getSql() {
   return sqlPromise;
 }
 
-export async function withDatabase<T>(work: (database: Database) => Promise<T> | T): Promise<T> {
+// Added after the first release, so existing databases are upgraded in place.
+const addedColumns: [table: string, column: string, type: string][] = [
+  ["revenue_transactions", "cash_cents", "INTEGER"],
+  ["revenue_transactions", "card_cents", "INTEGER"],
+  ["revenue_transactions", "vat_cents", "INTEGER"],
+  ["revenue_transactions", "other_cents", "INTEGER"],
+  ["documents", "source_size", "INTEGER"],
+  ["documents", "source_mtime", "INTEGER"],
+  ["documents", "page_date", "TEXT"],
+];
+
+function upgrade(database: Database) {
+  for (const [table, column, type] of addedColumns) {
+    if (!rows<{ name: string }>(database, `PRAGMA table_info(${table})`).some((item) => item.name === column)) database.run(`ALTER TABLE ${table} ADD COLUMN ${column} ${type}`);
+  }
+}
+
+let queue: Promise<unknown> = Promise.resolve();
+
+/** The whole file is read and rewritten each time, so calls must run one after another. */
+export function withDatabase<T>(work: (database: Database) => Promise<T> | T): Promise<T> {
+  const next = queue.then(() => runWithDatabase(work));
+  queue = next.catch(() => undefined);
+  return next;
+}
+
+async function runWithDatabase<T>(work: (database: Database) => Promise<T> | T): Promise<T> {
   await mkdir(localDataDirectory, { recursive: true });
   const SQL = await getSql();
   const file = databasePath();
   const database = existsSync(file) ? new SQL.Database(await readFile(file)) : new SQL.Database();
   const schema = await readFile(path.join(process.cwd(), "local-data", "schema.sql"), "utf8");
   database.run(schema);
+  upgrade(database);
   try {
     const result = await work(database);
-    await writeFile(file, Buffer.from(database.export()));
+    // Written beside the original then swapped, so an interrupted run cannot leave half a database.
+    await writeFile(`${file}.tmp`, Buffer.from(database.export()));
+    await rename(`${file}.tmp`, file);
     return result;
   } finally {
     database.close();
