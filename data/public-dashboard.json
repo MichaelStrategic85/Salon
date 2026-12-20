@@ -1,27 +1,556 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T17:12:21.522Z",
+  "generatedAt": "2026-12-20T11:02:50.000Z",
   "currency": "AED",
-  "notice": "No approved data has been published yet. Values remain zero until local records are reviewed, approved, and published.",
+  "notice": "Revenue from the KRG Ladies Salon revenue book, 2026-09-24 to 2026-12-19, reconciled day by day against the paper totals. Expenses are not yet included, so the operating result currently equals revenue. Management reporting, not audited accounting.",
   "summary": {
-    "revenueCents": 0,
+    "revenueCents": 14713225,
     "expenseCents": 0,
-    "operatingResultCents": 0,
-    "transactionCount": 0,
-    "averageTransactionCents": 0,
-    "expenseToRevenueRatio": null,
-    "operatingMargin": null
+    "operatingResultCents": 14713225,
+    "transactionCount": 1243,
+    "averageTransactionCents": 11837,
+    "expenseToRevenueRatio": 0,
+    "operatingMargin": 100
   },
-  "daily": [],
+  "daily": [
+    {
+      "date": "2026-09-24",
+      "revenueCents": 164650,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-09-25",
+      "revenueCents": 254170,
+      "expenseCents": 0,
+      "transactionCount": 22
+    },
+    {
+      "date": "2026-09-26",
+      "revenueCents": 274935,
+      "expenseCents": 0,
+      "transactionCount": 22
+    },
+    {
+      "date": "2026-09-27",
+      "revenueCents": 233040,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-09-29",
+      "revenueCents": 61235,
+      "expenseCents": 0,
+      "transactionCount": 6
+    },
+    {
+      "date": "2026-09-30",
+      "revenueCents": 228450,
+      "expenseCents": 0,
+      "transactionCount": 21
+    },
+    {
+      "date": "2026-10-01",
+      "revenueCents": 271190,
+      "expenseCents": 0,
+      "transactionCount": 21
+    },
+    {
+      "date": "2026-10-02",
+      "revenueCents": 232450,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-10-03",
+      "revenueCents": 201630,
+      "expenseCents": 0,
+      "transactionCount": 19
+    },
+    {
+      "date": "2026-10-04",
+      "revenueCents": 183650,
+      "expenseCents": 0,
+      "transactionCount": 19
+    },
+    {
+      "date": "2026-10-06",
+      "revenueCents": 261870,
+      "expenseCents": 0,
+      "transactionCount": 24
+    },
+    {
+      "date": "2026-10-07",
+      "revenueCents": 239335,
+      "expenseCents": 0,
+      "transactionCount": 18
+    },
+    {
+      "date": "2026-10-08",
+      "revenueCents": 95135,
+      "expenseCents": 0,
+      "transactionCount": 8
+    },
+    {
+      "date": "2026-10-09",
+      "revenueCents": 147395,
+      "expenseCents": 0,
+      "transactionCount": 15
+    },
+    {
+      "date": "2026-10-10",
+      "revenueCents": 248230,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-10-11",
+      "revenueCents": 213405,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-10-13",
+      "revenueCents": 217890,
+      "expenseCents": 0,
+      "transactionCount": 21
+    },
+    {
+      "date": "2026-10-14",
+      "revenueCents": 196235,
+      "expenseCents": 0,
+      "transactionCount": 16
+    },
+    {
+      "date": "2026-10-15",
+      "revenueCents": 203310,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-10-16",
+      "revenueCents": 149580,
+      "expenseCents": 0,
+      "transactionCount": 13
+    },
+    {
+      "date": "2026-10-17",
+      "revenueCents": 201500,
+      "expenseCents": 0,
+      "transactionCount": 16
+    },
+    {
+      "date": "2026-10-18",
+      "revenueCents": 258615,
+      "expenseCents": 0,
+      "transactionCount": 24
+    },
+    {
+      "date": "2026-10-20",
+      "revenueCents": 135485,
+      "expenseCents": 0,
+      "transactionCount": 13
+    },
+    {
+      "date": "2026-10-21",
+      "revenueCents": 121525,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-10-22",
+      "revenueCents": 148750,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-10-23",
+      "revenueCents": 246440,
+      "expenseCents": 0,
+      "transactionCount": 23
+    },
+    {
+      "date": "2026-10-24",
+      "revenueCents": 228920,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-10-25",
+      "revenueCents": 145690,
+      "expenseCents": 0,
+      "transactionCount": 9
+    },
+    {
+      "date": "2026-10-27",
+      "revenueCents": 121900,
+      "expenseCents": 0,
+      "transactionCount": 12
+    },
+    {
+      "date": "2026-10-28",
+      "revenueCents": 221150,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-10-29",
+      "revenueCents": 249060,
+      "expenseCents": 0,
+      "transactionCount": 22
+    },
+    {
+      "date": "2026-10-30",
+      "revenueCents": 269735,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-10-31",
+      "revenueCents": 283700,
+      "expenseCents": 0,
+      "transactionCount": 25
+    },
+    {
+      "date": "2026-11-01",
+      "revenueCents": 173825,
+      "expenseCents": 0,
+      "transactionCount": 15
+    },
+    {
+      "date": "2026-11-03",
+      "revenueCents": 138010,
+      "expenseCents": 0,
+      "transactionCount": 10
+    },
+    {
+      "date": "2026-11-04",
+      "revenueCents": 221550,
+      "expenseCents": 0,
+      "transactionCount": 19
+    },
+    {
+      "date": "2026-11-05",
+      "revenueCents": 136735,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-11-06",
+      "revenueCents": 286405,
+      "expenseCents": 0,
+      "transactionCount": 25
+    },
+    {
+      "date": "2026-11-07",
+      "revenueCents": 282670,
+      "expenseCents": 0,
+      "transactionCount": 25
+    },
+    {
+      "date": "2026-11-08",
+      "revenueCents": 115200,
+      "expenseCents": 0,
+      "transactionCount": 8
+    },
+    {
+      "date": "2026-11-10",
+      "revenueCents": 244290,
+      "expenseCents": 0,
+      "transactionCount": 20
+    },
+    {
+      "date": "2026-11-11",
+      "revenueCents": 113295,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-11-12",
+      "revenueCents": 293470,
+      "expenseCents": 0,
+      "transactionCount": 22
+    },
+    {
+      "date": "2026-11-13",
+      "revenueCents": 287135,
+      "expenseCents": 0,
+      "transactionCount": 26
+    },
+    {
+      "date": "2026-11-14",
+      "revenueCents": 267580,
+      "expenseCents": 0,
+      "transactionCount": 21
+    },
+    {
+      "date": "2026-11-15",
+      "revenueCents": 107045,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-11-17",
+      "revenueCents": 170405,
+      "expenseCents": 0,
+      "transactionCount": 15
+    },
+    {
+      "date": "2026-11-18",
+      "revenueCents": 242800,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-11-19",
+      "revenueCents": 131300,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-11-20",
+      "revenueCents": 151935,
+      "expenseCents": 0,
+      "transactionCount": 12
+    },
+    {
+      "date": "2026-11-21",
+      "revenueCents": 162340,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-11-22",
+      "revenueCents": 174685,
+      "expenseCents": 0,
+      "transactionCount": 16
+    },
+    {
+      "date": "2026-11-24",
+      "revenueCents": 171520,
+      "expenseCents": 0,
+      "transactionCount": 15
+    },
+    {
+      "date": "2026-11-25",
+      "revenueCents": 224810,
+      "expenseCents": 0,
+      "transactionCount": 19
+    },
+    {
+      "date": "2026-11-26",
+      "revenueCents": 204725,
+      "expenseCents": 0,
+      "transactionCount": 16
+    },
+    {
+      "date": "2026-11-27",
+      "revenueCents": 216450,
+      "expenseCents": 0,
+      "transactionCount": 19
+    },
+    {
+      "date": "2026-11-28",
+      "revenueCents": 147285,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-11-29",
+      "revenueCents": 157185,
+      "expenseCents": 0,
+      "transactionCount": 13
+    },
+    {
+      "date": "2026-12-01",
+      "revenueCents": 238770,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-12-02",
+      "revenueCents": 293955,
+      "expenseCents": 0,
+      "transactionCount": 25
+    },
+    {
+      "date": "2026-12-03",
+      "revenueCents": 196500,
+      "expenseCents": 0,
+      "transactionCount": 16
+    },
+    {
+      "date": "2026-12-04",
+      "revenueCents": 289405,
+      "expenseCents": 0,
+      "transactionCount": 24
+    },
+    {
+      "date": "2026-12-05",
+      "revenueCents": 147750,
+      "expenseCents": 0,
+      "transactionCount": 10
+    },
+    {
+      "date": "2026-12-06",
+      "revenueCents": 134630,
+      "expenseCents": 0,
+      "transactionCount": 10
+    },
+    {
+      "date": "2026-12-08",
+      "revenueCents": 29525,
+      "expenseCents": 0,
+      "transactionCount": 3
+    },
+    {
+      "date": "2026-12-09",
+      "revenueCents": 142570,
+      "expenseCents": 0,
+      "transactionCount": 11
+    },
+    {
+      "date": "2026-12-10",
+      "revenueCents": 159385,
+      "expenseCents": 0,
+      "transactionCount": 15
+    },
+    {
+      "date": "2026-12-11",
+      "revenueCents": 207350,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-12-12",
+      "revenueCents": 169840,
+      "expenseCents": 0,
+      "transactionCount": 14
+    },
+    {
+      "date": "2026-12-13",
+      "revenueCents": 199155,
+      "expenseCents": 0,
+      "transactionCount": 17
+    },
+    {
+      "date": "2026-12-15",
+      "revenueCents": 158750,
+      "expenseCents": 0,
+      "transactionCount": 12
+    },
+    {
+      "date": "2026-12-16",
+      "revenueCents": 134400,
+      "expenseCents": 0,
+      "transactionCount": 12
+    },
+    {
+      "date": "2026-12-17",
+      "revenueCents": 275360,
+      "expenseCents": 0,
+      "transactionCount": 23
+    },
+    {
+      "date": "2026-12-18",
+      "revenueCents": 273355,
+      "expenseCents": 0,
+      "transactionCount": 24
+    },
+    {
+      "date": "2026-12-19",
+      "revenueCents": 129620,
+      "expenseCents": 0,
+      "transactionCount": 12
+    }
+  ],
   "expenseCategories": [],
-  "treatments": [],
+  "treatments": [
+    {
+      "treatment": "Nails",
+      "count": 445,
+      "revenueCents": 5607130,
+      "averagePriceCents": 12600,
+      "averageDurationMinutes": 139
+    },
+    {
+      "treatment": "Lashes",
+      "count": 260,
+      "revenueCents": 3145360,
+      "averagePriceCents": 12098,
+      "averageDurationMinutes": 84
+    },
+    {
+      "treatment": "Gel polish (feet)",
+      "count": 177,
+      "revenueCents": 2056690,
+      "averagePriceCents": 11620,
+      "averageDurationMinutes": 71
+    },
+    {
+      "treatment": "Pedicure",
+      "count": 107,
+      "revenueCents": 1505425,
+      "averagePriceCents": 14069,
+      "averageDurationMinutes": 96
+    },
+    {
+      "treatment": "Hair",
+      "count": 73,
+      "revenueCents": 1289775,
+      "averagePriceCents": 17668,
+      "averageDurationMinutes": 123
+    },
+    {
+      "treatment": "Eyebrows & threading",
+      "count": 95,
+      "revenueCents": 403420,
+      "averagePriceCents": 4247,
+      "averageDurationMinutes": 23
+    },
+    {
+      "treatment": "Other services",
+      "count": 22,
+      "revenueCents": 242780,
+      "averagePriceCents": 11035,
+      "averageDurationMinutes": 84
+    },
+    {
+      "treatment": "Waxing",
+      "count": 24,
+      "revenueCents": 186370,
+      "averagePriceCents": 7765,
+      "averageDurationMinutes": 34
+    },
+    {
+      "treatment": "Manicure",
+      "count": 16,
+      "revenueCents": 151475,
+      "averagePriceCents": 9467,
+      "averageDurationMinutes": 65
+    },
+    {
+      "treatment": "Foot care & removals",
+      "count": 22,
+      "revenueCents": 89800,
+      "averagePriceCents": 4082,
+      "averageDurationMinutes": 22
+    },
+    {
+      "treatment": "Facials",
+      "count": 2,
+      "revenueCents": 35000,
+      "averagePriceCents": 17500,
+      "averageDurationMinutes": null
+    }
+  ],
   "awaitingReview": {
     "dates": [],
     "undatedPages": 0,
     "expenseEntries": 0
   },
   "period": {
-    "from": null,
-    "to": null
+    "from": "2026-09-24",
+    "to": "2026-12-19"
   }
 }
