@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T18:04:57.000Z",
+  "generatedAt": "2026-12-26T10:15:34.000Z",
   "currency": "AED",
-  "notice": "Revenue from the KRG Ladies Salon revenue book, 2026-09-24 to 2026-12-23, reconciled day by day against the paper totals. Revenue is shown before VAT; VAT collected is shown separately. Expenses are not shown on this dashboard for now. Management reporting, not audited accounting.",
+  "notice": "Revenue from the KRG Ladies Salon revenue book, 2026-09-24 to 2026-12-25, reconciled day by day against the paper totals. Revenue is shown before VAT; VAT collected is shown separately. Expenses are not shown on this dashboard for now. Management reporting, not audited accounting.",
   "summary": {
-    "revenueCents": 15032200,
+    "revenueCents": 15406000,
     "expenseCents": 0,
-    "operatingResultCents": 15032200,
-    "transactionCount": 1312,
-    "averageTransactionCents": 11457,
+    "operatingResultCents": 15406000,
+    "transactionCount": 1343,
+    "averageTransactionCents": 11471,
     "expenseToRevenueRatio": 0.0,
     "operatingMargin": 100.0
   },
@@ -802,44 +802,64 @@
       "cardCents": 117100,
       "otherCents": 38500,
       "vatCents": 5855
+    },
+    {
+      "date": "2026-12-24",
+      "revenueCents": 217100,
+      "expenseCents": 0,
+      "transactionCount": 19,
+      "cashCents": 91000,
+      "cardCents": 126100,
+      "otherCents": 0,
+      "vatCents": 6355
+    },
+    {
+      "date": "2026-12-25",
+      "revenueCents": 156700,
+      "expenseCents": 0,
+      "transactionCount": 12,
+      "cashCents": 24000,
+      "cardCents": 132700,
+      "otherCents": 0,
+      "vatCents": 6635
     }
   ],
   "expenseCategories": [],
   "treatments": [
     {
       "treatment": "Nails",
-      "count": 473,
-      "revenueCents": 5755400,
-      "averagePriceCents": 12168,
+      "count": 486,
+      "revenueCents": 5903100,
+      "averagePriceCents": 12146,
       "averageDurationMinutes": 139
     },
     {
       "treatment": "Lashes",
-      "count": 276,
-      "revenueCents": 3246400,
-      "averagePriceCents": 11762,
-      "averageDurationMinutes": 82
+      "count": 283,
+      "revenueCents": 3333300,
+      "averagePriceCents": 11778,
+      "averageDurationMinutes": 81
     },
     {
       "treatment": "Gel polish (feet)",
-      "count": 188,
-      "revenueCents": 2117300,
-      "averagePriceCents": 11262,
-      "averageDurationMinutes": 74
+      "count": 193,
+      "revenueCents": 2170200,
+      "averagePriceCents": 11245,
+      "averageDurationMinutes": 73
     },
     {
       "treatment": "Pedicure",
-      "count": 113,
-      "revenueCents": 1542200,
-      "averagePriceCents": 13648,
-      "averageDurationMinutes": 92
+      "count": 117,
+      "revenueCents": 1605000,
+      "averagePriceCents": 13718,
+      "averageDurationMinutes": 94
     },
     {
       "treatment": "Hair",
-      "count": 73,
-      "revenueCents": 1249600,
-      "averagePriceCents": 17118,
-      "averageDurationMinutes": 123
+      "count": 74,
+      "revenueCents": 1255100,
+      "averagePriceCents": 16961,
+      "averageDurationMinutes": 118
     },
     {
       "treatment": "Eyebrows & threading",
@@ -864,10 +884,10 @@
     },
     {
       "treatment": "Manicure",
-      "count": 17,
-      "revenueCents": 156400,
-      "averagePriceCents": 9200,
-      "averageDurationMinutes": 55
+      "count": 18,
+      "revenueCents": 174400,
+      "averagePriceCents": 9689,
+      "averageDurationMinutes": 65
     },
     {
       "treatment": "Foot care & removals",
@@ -891,6 +911,6 @@
   },
   "period": {
     "from": "2026-09-24",
-    "to": "2026-12-23"
+    "to": "2026-12-25"
   }
 }
